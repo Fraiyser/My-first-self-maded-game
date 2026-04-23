@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://dcygk345vkp3r"]
+
+[ext_resource type="Script" uid="uid://b7iai6mtkf2pp" path="res://scripts/ui.gd" id="1_b3bc3"]
+
+[node name="Control" type="Control" unique_id=924728735]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_b3bc3")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1290082280]
+process_mode = 3
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=716633945]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 33
+text = "ОЧКИ:"
+
+[node name="Label2" type="Label" parent="CanvasLayer" unique_id=1760192403]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -97.0
+offset_bottom = 46.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 33
+text = "УРОВЕНЬ:"
+
+[node name="Label3" type="Label" parent="CanvasLayer" unique_id=1920672485]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -81.0
+offset_right = 81.0
+offset_bottom = 46.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 33
+text = "жизни"
+
+[node name="Panel" type="Panel" parent="CanvasLayer" unique_id=450803291]
+visible = false
+modulate = Color(6.9061527, 6.9061527, 6.9061527, 1)
+self_modulate = Color(0, 0, 0, 1)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -245.0
+offset_top = -82.0
+offset_right = 212.0
+offset_bottom = 157.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+
+[node name="Button" type="Button" parent="CanvasLayer/Panel" unique_id=1114128613]
+modulate = Color(1.4954206, 1.3167642, 1.4954206, 1)
+self_modulate = Color(0.78039217, 0.7254902, 0.13725491, 1)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -74.5
+offset_top = -78.0
+offset_right = 86.5
+offset_bottom = -47.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Рестарт"
+
+[node name="game_over" type="Label" parent="CanvasLayer/Panel" unique_id=1940766321]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button2" type="Button" parent="CanvasLayer/Panel" unique_id=1440450987]
+modulate = Color(1.4954206, 1.3167642, 1.4954206, 1)
+self_modulate = Color(0.78039217, 0.7254902, 0.13725491, 1)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -74.5
+offset_top = -37.0
+offset_right = 86.5
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Выход"
+
+[connection signal="pressed" from="CanvasLayer/Panel/Button" to="." method="_on_restart_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/Button2" to="." method="_on_button_exit_pressed"]

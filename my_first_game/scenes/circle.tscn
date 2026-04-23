@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://ceu80pgu2adeb"]
+
+[ext_resource type="Texture2D" uid="uid://r806wc1dr66j" path="res://1642280437_5-abrakadabra-fun-p-zheltii-krug-png-21.png" id="1_ot13w"]
+[ext_resource type="Script" uid="uid://bv5ww2w23bkbf" path="res://scripts/circle.gd" id="1_whlr7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_whlr7"]
+size = Vector2(33, 32)
+
+[node name="star" type="Area2D" unique_id=1009745461 groups=["star"]]
+visibility_layer = 2
+script = ExtResource("1_whlr7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=430358013]
+scale = Vector2(0.02, 0.02)
+texture = ExtResource("1_ot13w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=339819511]
+position = Vector2(0.5, -1)
+shape = SubResource("RectangleShape2D_whlr7")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=416537184]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

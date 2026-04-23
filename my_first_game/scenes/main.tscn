@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://g8iep486d3s0"]
+
+[ext_resource type="Script" uid="uid://c51gr6ba7pq7g" path="res://scripts/main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://dpyr0b8kwpv2n" path="res://scenes/player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://ceu80pgu2adeb" path="res://scenes/circle.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://dcygk345vkp3r" path="res://scenes/UI.tscn" id="4_1bvp3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ig7tw"]
+size = Vector2(0.5625, 360.25)
+
+[node name="main" type="Node2D" unique_id=2115436780]
+script = ExtResource("1_h2yge")
+star_scene = ExtResource("2_0xm2m")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1276228468]
+position = Vector2(254, 289)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1773211839]
+position = Vector2(-255, -105)
+shape = SubResource("RectangleShape2D_ig7tw")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=998763643]
+position = Vector2(386, -105)
+shape = SubResource("RectangleShape2D_ig7tw")
+
+[node name="player" parent="." unique_id=1729827471 instance=ExtResource("1_ig7tw")]
+position = Vector2(263, 287)
+
+[node name="Timer" type="Timer" parent="." unique_id=1937368734]
+wait_time = 1.9499999999999995
+autostart = true
+
+[node name="Control" parent="." unique_id=924728735 instance=ExtResource("4_1bvp3")]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
