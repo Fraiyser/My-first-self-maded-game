@@ -4,7 +4,7 @@ my first self maded game simple as possible
 Простая 2D-игра на Godot 4. Нужно управлять корзинкой и ловить падающие звёзды.
 
 ## 🎮 Управление
-- **Стрелки влево/вправо** — движение корзинки
+- **A/D** — движение корзинки
 - **Кнопка Restart** — начать заново
 - **Exit** — выход из игры
 
@@ -48,7 +48,7 @@ my first self maded game simple as possible
  simple 2D game made with Godot 4. Control the basket and catch falling stars.
 
 ## 🎮 Controls
-- **Left / Right arrow keys** — move the basket
+- **A/D** keys** — move the basket
 - **Restart button** — start a new game
 - **Exit button** — quit the game
 
