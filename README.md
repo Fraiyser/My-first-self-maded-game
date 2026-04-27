@@ -1,4 +1,4 @@
-# my first self maded game
+# Catch the ball
 my first self maded game simple as possible 
 
 Простая 2D-игра на Godot 4. Нужно управлять корзинкой и ловить падающие звёзды.
