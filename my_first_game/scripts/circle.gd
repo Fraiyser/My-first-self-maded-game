@@ -1,7 +1,7 @@
 extends Area2D
 class_name Star
+signal star_uncatched
 
-@onready var player : Player = get_tree().get_first_node_in_group("player")
 
 var circle_speed = 100 
 var velocity = Vector2.DOWN 
@@ -15,5 +15,5 @@ func _process(delta: float) -> void:
 
 
 func _on_visible_on_screen_notifier_2d_screen_exited() -> void:
-	player.lives -= 1
+	star_uncatched.emit()
 	queue_free()

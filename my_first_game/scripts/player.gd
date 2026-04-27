@@ -4,7 +4,11 @@ class_name Player
 
 signal level_changed(star_speed: int)
 
-var star: Star = null
+
+
+func _ready() -> void:
+	pass
+
 
 
 var cube_speed = 300.0 
@@ -33,5 +37,5 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 			lives += 1
 			points -= points_to_next_level
 			points_to_next_level = base * diff_level
-			star = get_tree().get_first_node_in_group("star")
+			var star = get_tree().get_first_node_in_group("star")
 			level_changed.emit(star.circle_speed) 
